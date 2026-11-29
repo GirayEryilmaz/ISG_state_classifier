@@ -100,15 +100,14 @@ If you use this classifier in your work and find it useful, please cite our pape
 > Eryilmaz, Giray, et al. "Dose-dependent IFN programs in myeloid cells after mRNA and adenovirus COVID-19 vaccination." *JCI Insight* 11.4 (2026): e199245. https://doi.org/10.1172/jci.insight.199245
 
 ```bibtex
-@article{eryilmaz2026isg,
-  author  = {Eryilmaz, Giray and others},
-  title   = {Dose-dependent IFN programs in myeloid cells after mRNA and adenovirus COVID-19 vaccination},
-  journal = {JCI Insight},
-  volume  = {11},
-  number  = {4},
-  pages   = {e199245},
-  year    = {2026},
-  doi     = {10.1172/jci.insight.199245}
+@article{eryilmaz2026dose,
+  title={Dose-dependent IFN programs in myeloid cells after mRNA and adenovirus COVID-19 vaccination},
+  author={Eryilmaz, Giray and Yazici, Yilmaz Yucehan and Marches, Radu and Mimitou, Eleni P and Kenyon-Pesce, Lisa and Handrejk, Kim and Jangra, Sonia and Schotsaert, Michael and Garc{\'\i}a-Sastre, Adolfo and Kuchel, George A and others},
+  journal={JCI insight},
+  volume={11},
+  number={4},
+  pages={e199245},
+  year={2026}
 }
 ```
 
